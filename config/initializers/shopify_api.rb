@@ -1,0 +1,1 @@
+# ShopifyAPI::Session.setup(api_key: '2b8e676f8c7bd4279821605a969d1493', secret: '202ef3a61e598fdde165af62109deacc')
